@@ -25,7 +25,8 @@ Obter o **Número de Série (Serial Number)** diretamente pela BIOS/sistema oper
    Get-CimInstance -ClassName Win32_BIOS | Select-Object SerialNumber´´´
 3. **Alternativa compatível com versões mais antigas (CMD/PowerShell):**
 
-   ```wmic bios get serialnumber´´´
+   ```cmd
+   wmic bios get serialnumber´´´
 
 
 ## 🛠️ Solução de Problemas Comuns
