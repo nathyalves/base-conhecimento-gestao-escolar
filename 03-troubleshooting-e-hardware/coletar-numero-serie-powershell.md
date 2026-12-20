@@ -22,11 +22,13 @@ Obter o **Número de Série (Serial Number)** diretamente pela BIOS/sistema oper
 2. **Executar o comando de consulta:** copie e cole o comando abaixo e pressione **Enter**:
 
    ```powershell
-   Get-CimInstance -ClassName Win32_BIOS | Select-Object SerialNumber´´´
+   Get-CimInstance -ClassName Win32_BIOS | Select-Object SerialNumber
+   ```
 3. **Alternativa compatível com versões mais antigas (CMD/PowerShell):**
 
    ```cmd
-   wmic bios get serialnumber´´´
+   wmic bios get serialnumber
+   ```
 
 
 ## 🛠️ Solução de Problemas Comuns
